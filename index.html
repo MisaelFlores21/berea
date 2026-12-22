@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BEREA · Programa gratuito de estudio bíblico para Windows</title>
-  <meta name="description" content="BEREA es un programa gratuito para estudiar la Biblia sin internet: Biblias, interlineal hebreo y griego, enciclopedia, atlas y cronología. Para Windows 10 y 11.">
+  <title>BEREA · Programa gratuito de estudio bíblico para Windows y Android</title>
+  <meta name="description" content="BEREA es un programa gratuito para estudiar la Biblia sin internet: Biblias, interlineal hebreo y griego, enciclopedia, atlas y cronología. Para Windows 10 y 11 y celulares Android.">
   <meta name="theme-color" content="#121110">
   <meta property="og:title" content="BEREA · Estudio bíblico sin internet">
-  <meta property="og:description" content="Programa gratuito para Windows: Biblias, interlineal, enciclopedia, atlas y cronología, todo en tu compu.">
+  <meta property="og:description" content="Programa gratuito para Windows y Android: Biblias, interlineal, enciclopedia, atlas y cronología, sin internet.">
   <meta property="og:image" content="img/lector.webp">
   <link rel="icon" href="favicon.ico">
   <link rel="preload" href="fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -33,15 +33,22 @@
     <section class="portada" aria-labelledby="titulo">
       <div class="portada-texto">
         <h1 id="titulo">Estudiá la Biblia a fondo, sin internet.</h1>
-        <p class="bajada">BEREA es un programa gratuito para Windows. Trae Biblias, el texto original en hebreo y griego, una enciclopedia, un atlas y una cronología. Lo instalás una vez y funciona siempre, aunque no tengas conexión.</p>
+        <p class="bajada">BEREA es un programa gratuito para Windows y Android. Trae Biblias, el texto original en hebreo y griego, una enciclopedia, un atlas y una cronología. Lo instalás una vez y funciona siempre, aunque no tengas conexión.</p>
 
         <div class="accion">
-          <a class="boton-descarga" href="https://github.com/MisaelFlores21/berea/releases/download/v1.0.1/BEREA-SOFTWARE-Setup-1.0.1.exe" data-descarga>
-            <svg class="boton-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Descargar gratis</span>
-          </a>
-          <p class="accion-datos"><span data-version>Versión 1.0.1</span> · <span data-peso>267 MB</span> · Windows 10 y 11</p>
-          <p class="accion-aviso" data-aviso-equipo hidden>BEREA funciona en computadoras con Windows. Abrí esta página desde tu compu para descargarlo.</p>
+          <div class="botones">
+            <a class="boton-descarga" href="https://github.com/MisaelFlores21/berea/releases/download/v1.0.1/BEREA-SOFTWARE-Setup-1.0.1.exe" data-descarga data-sistema="windows">
+              <svg class="boton-icono" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.1 10.2 4v7.3H3zM11.2 3.9 21 2.5v8.8h-9.8zM3 12.3h7.2v7.3L3 18.6zM11.2 12.3H21v8.9l-9.8-1.4z"/></svg>
+              <span>Descargar para Windows</span>
+            </a>
+            <a class="boton-descarga" href="https://github.com/MisaelFlores21/berea/releases/download/android-v1.0.1/BEREA-1.0.1.apk" data-descarga-android data-sistema="android">
+              <svg class="boton-icono" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.6 3.2a.6.6 0 0 1 .8.2l1.3 2.2a7.8 7.8 0 0 1 4.6 0l1.3-2.2a.6.6 0 1 1 1 .6l-1.2 2.1A7 7 0 0 1 19 12H5a7 7 0 0 1 3.6-5.9L7.4 4a.6.6 0 0 1 .2-.8ZM9 8.6a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm6 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2ZM5 13h14v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-6Z"/></svg>
+              <span>Descargar para Android</span>
+            </a>
+          </div>
+          <p class="accion-datos"><span data-version>Windows 1.0.1</span> · <span data-peso>267 MB</span> · Windows 10 y 11</p>
+          <p class="accion-datos"><span data-version-android>Android 1.0.1</span> · <span data-peso-android>86 MB</span> · Android 8 o más nuevo</p>
+          <p class="accion-aviso" data-aviso-equipo hidden>BEREA funciona en computadoras con Windows y en celulares Android.</p>
         </div>
       </div>
 
@@ -101,16 +108,18 @@
           <li><strong>Tu biblioteca:</strong> sumá tus libros en PDF, EPUB o Word y leelos al lado de la Biblia.</li>
           <li><strong>Búsqueda</strong> por pasaje o por palabra.</li>
           <li><strong>Se actualiza solo</strong> cuando hay una versión nueva.</li>
+          <li><strong>En el celular:</strong> Biblias, interlineal, buscador, notas, resaltados y la enciclopedia (sin imágenes, atlas ni cronología).</li>
         </ul>
       </div>
     </section>
 
     <section class="instalar" id="instalar" aria-labelledby="titulo-instalar">
       <h2 id="titulo-instalar" class="titulo-seccion">Cómo instalarlo</h2>
+      <h3 class="pasos-sistema">En la computadora (Windows)</h3>
       <ol class="pasos">
         <li>
           <h3>Descargalo</h3>
-          <p>Tocá «Descargar gratis». Se baja un solo archivo: <span class="archivo" data-archivo>BEREA-SOFTWARE-Setup-1.0.1.exe</span>.</p>
+          <p>Tocá «Descargar para Windows». Se baja un solo archivo: <span class="archivo" data-archivo>BEREA-SOFTWARE-Setup-1.0.1.exe</span>.</p>
         </li>
         <li>
           <h3>Abrilo</h3>
@@ -121,10 +130,32 @@
           <p>Elegí dónde instalarlo y listo. Ocupa unos 740 MB y desde ahí funciona sin internet.</p>
         </li>
       </ol>
-      <a class="boton-descarga boton-descarga--secundario" href="https://github.com/MisaelFlores21/berea/releases/download/v1.0.1/BEREA-SOFTWARE-Setup-1.0.1.exe" data-descarga>
-        <svg class="boton-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>Descargar gratis</span>
-      </a>
+      <h3 class="pasos-sistema">En el celular (Android)</h3>
+      <ol class="pasos">
+        <li>
+          <h3>Descargalo</h3>
+          <p>Desde el celular, tocá «Descargar para Android». Se baja un solo archivo: <span class="archivo" data-archivo-android>BEREA-1.0.1.apk</span>.</p>
+        </li>
+        <li>
+          <h3>Abrilo</h3>
+          <p>Abrilo desde la notificación o desde <strong>Descargas</strong>. Si el celular avisa que no permite instalar apps de esta fuente, tocá <strong>Ajustes</strong>, activá el permiso y volvé atrás.</p>
+        </li>
+        <li>
+          <h3>Instalalo</h3>
+          <p>Tocá <strong>Instalar</strong>. La primera vez que la abrís tarda un poco mientras prepara la Biblia. Después funciona sin internet y te avisa cuando hay una versión nueva.</p>
+        </li>
+      </ol>
+
+      <div class="botones">
+            <a class="boton-descarga boton-descarga--secundario" href="https://github.com/MisaelFlores21/berea/releases/download/v1.0.1/BEREA-SOFTWARE-Setup-1.0.1.exe" data-descarga data-sistema="windows">
+              <svg class="boton-icono" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.1 10.2 4v7.3H3zM11.2 3.9 21 2.5v8.8h-9.8zM3 12.3h7.2v7.3L3 18.6zM11.2 12.3H21v8.9l-9.8-1.4z"/></svg>
+              <span>Descargar para Windows</span>
+            </a>
+            <a class="boton-descarga boton-descarga--secundario" href="https://github.com/MisaelFlores21/berea/releases/download/android-v1.0.1/BEREA-1.0.1.apk" data-descarga-android data-sistema="android">
+              <svg class="boton-icono" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.6 3.2a.6.6 0 0 1 .8.2l1.3 2.2a7.8 7.8 0 0 1 4.6 0l1.3-2.2a.6.6 0 1 1 1 .6l-1.2 2.1A7 7 0 0 1 19 12H5a7 7 0 0 1 3.6-5.9L7.4 4a.6.6 0 0 1 .2-.8ZM9 8.6a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm6 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2ZM5 13h14v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-6Z"/></svg>
+              <span>Descargar para Android</span>
+            </a>
+          </div>
     </section>
   </main>
 

@@ -238,3 +238,18 @@ a:hover { color: var(--accent-hover); }
   .funcion-captura { margin-inline: calc(-1 * var(--margen) / 2); }
 }
 .funcion-captura--detalle { justify-self: center; max-width: 592px; background: #181614; }
+
+/* Dos botones: Windows y Android (el del sistema del visitante va primero y relleno) */
+.botones { display: flex; flex-wrap: wrap; gap: 12px; }
+.botones .boton-descarga { padding: 16px 24px 16px 20px; font-size: 17px; }
+.botones .boton-descarga + .boton-descarga {
+  background: transparent; color: var(--accent);
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--accent) 70%, transparent);
+}
+.botones .boton-descarga + .boton-descarga:hover { background: var(--accent-soft); color: var(--accent-hover); }
+.accion-datos + .accion-datos { margin-top: 4px; }
+.pasos-sistema { margin: 0 0 20px; font-size: 1rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.pasos + .pasos-sistema { margin-top: 8px; }
+@media (max-width: 620px) {
+  .botones { flex-direction: column; }
+}
