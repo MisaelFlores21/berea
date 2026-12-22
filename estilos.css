@@ -253,3 +253,11 @@ a:hover { color: var(--accent-hover); }
 @media (max-width: 620px) {
   .botones { flex-direction: column; }
 }
+
+/* Qué trae la versión para celular */
+.celular { margin-top: clamp(56px, 8vw, 96px); scroll-margin-top: 90px; }
+.celular-bajada { margin-top: 16px; max-width: 38ch; color: var(--muted); }
+.celular h4 { margin: 0 0 6px; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.celular ul + h4 { margin-top: 32px; }
+.accion-datos a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.accion-datos a:hover { color: var(--ink); }
