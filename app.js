@@ -1,5 +1,5 @@
 // BEREA · web de descarga
-// El botón ya apunta al instalador de la versión 1.0.0, así que funciona sin JavaScript.
+// El botón ya apunta al instalador de la versión 1.0.1, así que funciona sin JavaScript.
 // Acá se cambia por el de la versión más nueva publicada en GitHub.
 (() => {
   const REPO = 'MisaelFlores21/berea'
@@ -16,7 +16,7 @@
       document.querySelectorAll('[data-peso]').forEach((e) => { e.textContent = `${Math.round(exe.size / 1e6)} MB` })
       document.querySelectorAll('[data-archivo]').forEach((e) => { e.textContent = exe.name })
     })
-    .catch(() => { /* sin conexión con GitHub: queda el enlace a la 1.0.0 */ })
+    .catch(() => { /* sin conexión con GitHub: queda el enlace a la 1.0.1 */ })
 
   // Celulares, tablets y Mac: avisar que BEREA es para Windows
   const ua = navigator.userAgent
